@@ -19,6 +19,11 @@
       （3）FlowLayout(int align,int h,int v)  带参的构造方法，align居中方式，h水平组件距离、v垂直组件的间距。
 
 ### 3.卡片布局管理器（CardLayout）
+      CardLayout布局管理器将容器分层，每层显示空间占据整个容器的大小，但每层只允许放放一个组件
+
+     （1）CardLayout()  无参的构造方法，其默认的间距值是0.
+     （2）CardLayout(int h,int v)  带参的构造方法，指定水平、垂直组件间距.
+
 ### 4.网格布局管理器（GridLayout）
 ### 5.网格包布局管理器（GridBagLayout）
 ### 6.盒布局管理器（BoxLayout）
