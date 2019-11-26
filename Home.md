@@ -1,4 +1,4 @@
-# AWT编程之布局管理器
+[readme.md](https://github.com/buuli/awt-/blob/master/README.md)# AWT编程之布局管理器
 ### 1.边框布局管理器（BorderLayout）
       BorderLayout是Frame、Window、Dialog的默认布局管理器。边框布局管理器将窗口分为5个部分：North、South、East、West、Center,
       值得注意的一点是边：框布局管理器不要求5个区域都有组件，在没有组件的情况下中间（Center）的区域自动扩张去占领未添加组建的区域，以 
