@@ -27,5 +27,9 @@
      （2）CardLayout(int h,int v)  带参的构造方法，指定水平、垂直组件间距.
 
 ### 4.网格布局管理器（GridLayout）
+      GridLayout布局管理器，可以规定组件的行和列。
+      (1) GridLayout() 无参，创建默认值的网格布局。即每个组件占据一行一列。
+      (2) GridLayout(int row,int col,int hgap,int vgap) 有参，创建有指定行和列的组件，并且指定间距。
 ### 5.网格包布局管理器（GridBagLayout）
+
 ### 6.盒布局管理器（BoxLayout）
